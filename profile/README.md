@@ -35,9 +35,15 @@ More than a test execution framework — an integrated solution for automation a
 
 ### Execution Dashboard
 
-<!-- Insert the verified dashboard image URL here -->
+<div align="center">
 
-Centralised visibility into test execution, browser coverage, application-level results, execution history and quality metrics.
+<a href="https://github.com/QACortex/qa-cortex-playwright-starter">
+  <img src="https://raw.githubusercontent.com/QACortex/qa-cortex-playwright-starter/main/docs/assets/qa-cortex-execution-overview.png" alt="QA Cortex Playwright Starter Execution Dashboard" width="100%">
+</a>
+
+<em>QA Cortex Playwright Starter — Execution Overview</em>
+
+</div>
 
 ### Key Capabilities
 
