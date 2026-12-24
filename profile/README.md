@@ -3,12 +3,11 @@
 
 # QA Cortex
 
-### Engineering Quality. Simplifying Automation.
+### Quality Engineering. Beyond Test Automation.
 
-Reusable automation frameworks · Intelligent reporting · Quality engineering
+Reusable Frameworks · Execution Intelligence · Quality Engineering
 
-[![Website](https://img.shields.io/badge/Website-QA_Cortex-6366F1?style=for-the-badge)](https://qacortex.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinoth_Rathinam-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinothrk/)
+[![Official Website](https://img.shields.io/badge/Official_Website-QA_Cortex-6366F1?style=for-the-badge)](https://qacortex.com/)
 
 </div>
 
@@ -16,63 +15,71 @@ Reusable automation frameworks · Intelligent reporting · Quality engineering
 
 ## About QA Cortex
 
-QA Cortex is an independent quality engineering initiative focused on building reusable, scalable and configuration-driven test automation frameworks.
+QA Cortex is an independent, open-source quality engineering initiative focused on building reusable automation frameworks, execution intelligence and practical engineering tools.
 
-Our mission is to empower automation engineers, SDETs, quality engineering teams and learners to build reliable automation solutions without starting from scratch.
+Our mission is to empower automation engineers, SDETs, quality engineering teams and learners to build reliable, scalable automation solutions without starting from scratch.
 
-## Featured Product
+## Our Products
 
 ### QA Cortex Playwright Starter
 
-[![Version](https://img.shields.io/github/v/release/QACortex/qa-cortex-playwright-starter?label=Release&color=blue)](https://github.com/QACortex/qa-cortex-playwright-starter/releases)
+[![Version](https://img.shields.io/github/v/release/QACortex/qa-cortex-playwright-starter?label=Release&color=blue)](https://github.com/QACortex/qa-cortex-playwright-starter/releases/latest)
 ![Playwright](https://img.shields.io/badge/Playwright-Automation-45BA4B)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Framework-3178C6?logo=typescript&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A ready-to-use, scalable Playwright test automation framework designed for real-world projects.
+A reusable, application-independent Playwright test automation framework designed for real-world projects.
 
 More than a test execution framework — an integrated solution for automation architecture, execution management, reporting, analytics and quality gates.
 
-### Execution Dashboard
+### Execution Intelligence
 
 <div align="center">
 
 <a href="https://github.com/QACortex/qa-cortex-playwright-starter">
-  <img src="https://raw.githubusercontent.com/QACortex/qa-cortex-playwright-starter/main/docs/assets/qa-cortex-execution-overview.png" alt="QA Cortex Playwright Starter Execution Dashboard" width="100%">
+  <img src="https://raw.githubusercontent.com/QACortex/qa-cortex-playwright-starter/main/docs/assets/overview-execution.webp" alt="QA Cortex Playwright Starter — Execution Summary Dashboard" width="100%">
 </a>
 
-<em>QA Cortex Playwright Starter — Execution Overview</em>
+<em>QA Cortex Playwright Starter — Execution Summary</em>
 
 </div>
 
 ### Key Capabilities
 
-| | |
+| Capability | Capability |
 |---|---|
-| **Reusable Framework Architecture** | **Centralised Configuration** |
-| Application-independent framework core | Simplified, configuration-driven execution |
-| **Cross-Browser Execution** | **Execution Analytics** |
-| Chromium, Firefox and WebKit | Centralised dashboards and historical trends |
-| **Flaky Test Analysis** | **Quality Gates** |
-| Test reliability and stability insights | Quick Gate and Release Gate validation |
-| **Integrated Reporting** | **Runtime Data Exports** |
-| Playwright HTML and Allure reports | Structured JSON and execution evidence |
-| **CI/CD Integration** | **Bring Your Own Application** |
-| GitHub Actions automation | Adapt the framework to your own projects |
+| **Reusable Framework Architecture** | **Cross-Browser Execution** |
+| Application-independent framework core | Chromium, Firefox and WebKit |
+| **Quality Gates** | **Flaky Test Insights** |
+| Quick Gate and Release Gate validation | Test reliability and stability analysis |
+| **Historical Execution Analytics** | **CI/CD Integration** |
+| Execution dashboards and historical trends | GitHub Actions automation |
 
 <div align="center">
 
 [![Explore Framework](https://img.shields.io/badge/Explore_Framework-181717?style=for-the-badge&logo=github)](https://github.com/QACortex/qa-cortex-playwright-starter)
 [![Download Release](https://img.shields.io/badge/Download_Release-2563EB?style=for-the-badge)](https://github.com/QACortex/qa-cortex-playwright-starter/releases/latest)
-[![Documentation](https://img.shields.io/badge/Documentation-059669?style=for-the-badge)](https://github.com/QACortex/qa-cortex-playwright-starter#readme)
+[![Documentation](https://img.shields.io/badge/Documentation-059669?style=for-the-badge)](https://github.com/QACortex/qa-cortex-playwright-starter/tree/main/docs)
 
 </div>
 
 ---
 
+## Product Roadmap
+
+QA Cortex is evolving into a broader quality engineering ecosystem, extending beyond traditional GUI test automation.
+
+| Product Area | Focus | Status |
+|---|---|---|
+| **GUI Test Automation** | Reusable Playwright automation framework, execution intelligence and quality gates | ![Available](https://img.shields.io/badge/Available-16A34A) |
+| **API Test Automation** | Reusable API automation capabilities and service-level validation | ![Planned](https://img.shields.io/badge/Planned-2563EB) |
+| **AI-Powered QA Agents** | Intelligent automation and quality engineering workflows | ![Under Exploration](https://img.shields.io/badge/Under_Exploration-64748B) |
+
+---
+
 ## Our Vision
 
-Build a growing ecosystem of practical quality engineering frameworks and tools that make test automation easier to adopt, maintain and scale.
+Build an accessible, open-source quality engineering ecosystem that simplifies automation adoption, maintenance and scalability without compromising reliability.
 
 ### Engineering Principles
 
@@ -90,42 +97,19 @@ Build a growing ecosystem of practical quality engineering frameworks and tools 
 
 **Senior SDET | Test Automation Architecture | Founder of QA Cortex**
 
-I specialise in designing scalable test automation frameworks, reusable automation architecture, CI/CD integration and quality engineering solutions.
+Independent developer and maintainer of QA Cortex, focused on reusable automation architecture, scalable test automation frameworks, execution intelligence and modern quality engineering.
 
-QA Cortex is my independent engineering initiative, demonstrating practical approaches to modern test automation, framework design, execution intelligence and continuous quality engineering.
-
-I design, develop and maintain QA Cortex with a focus on delivering reusable, maintainable and practical automation solutions for engineers and quality engineering teams.
-
-### Technical Focus Areas
-
-- Test Automation Framework Design & Architecture
-- Scalable and Reusable Automation Solutions
-- Playwright & TypeScript
-- CI/CD Integration & Continuous Testing
-- Quality Gates & Release Validation
-- Test Reporting & Execution Analytics
-- Test Reliability & Flaky Test Management
-- Quality Engineering & Automation Strategy
+QA Cortex is my independent engineering initiative, demonstrating practical approaches to framework design, continuous testing and quality engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinoth_Rathinam-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinothrk/)
-
----
-
-## Connect & Explore
-
-| Platform | Link |
-|---|---|
-| Website | [QA Cortex](https://qacortex.com) |
-| GitHub | [QA Cortex Organisation](https://github.com/QACortex) |
-| LinkedIn | [Vinoth Rathinam](https://www.linkedin.com/in/vinothrk/) |
-| Featured Product | [QA Cortex Playwright Starter](https://github.com/QACortex/qa-cortex-playwright-starter) |
-| Feedback | [Report an Issue or Suggest an Improvement](https://github.com/QACortex/qa-cortex-playwright-starter/issues) |
 
 ---
 
 <div align="center">
 
 **Built for automation engineers. Designed for real-world testing.**
+
+[Official Website](https://qacortex.com/) · [GitHub](https://github.com/QACortex) · [LinkedIn](https://www.linkedin.com/in/vinothrk/)
 
 Copyright © 2026 QA Cortex
 
